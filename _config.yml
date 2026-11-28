@@ -1,14 +1,8 @@
 title: Fujima Electronics
 #description: Fujima Electronics's Github Page
-#theme: just-the-docs
-remote_theme: just-the-docs/just-the-docs
-color_scheme: "dark"
 
-#url: https://just-the-docs.github.io
 baseurl: ""
 #url: https://fujimaelectronics.github.io/
-
-include: ['jp']
 
 exclude:
   - README.md
@@ -16,10 +10,3 @@ exclude:
 
 #favicon_ico: /assets/img/favicon.ico
 #nav_enabled: true
-
-
-# Callouts
-callouts:
-  important:
-    title: Important
-    color: yellow
